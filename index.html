@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Karyawan Office</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brandmark">✦</div><div><b>AI KARYAWAN</b><small>VIRTUAL OFFICE</small></div></div>
+    <div class="workspace"><span class="dot"></span> Owner Workspace <small>FREE AI EDITION</small></div>
+    <nav>
+      <a class="active" href="#dashboard">▦ <span>Dashboard</span></a>
+      <a href="#employees">♙ <span>Karyawan AI</span></a>
+      <a href="#tasks">☷ <span>Manajemen Tugas</span></a>
+      <a href="#chat">✧ <span>AI Workspace</span></a>
+      <a href="#approval">✓ <span>Persetujuan Owner</span></a>
+    </nav>
+    <div class="sidefoot"><div class="avatar">OW</div><div><b>Owner</b><small>Administrator</small></div><span class="online"></span></div>
+  </aside>
+  <main>
+    <header><div><small>MONDAY / OWNER WORKSPACE</small><h1>Dashboard</h1><p>Pusat kendali karyawan AI perusahaan Anda.</p></div><div class="header-right"><span class="pill"><i></i> Sistem siap</span><div class="avatar">OW</div></div></header>
+    <section class="panel" style="margin-bottom:16px"><b>Enterprise backend v2.0 disiapkan.</b><p>UI ini masih membutuhkan layar login/bootstrap. Buat Owner melalui API sesuai README sebelum memakai chat.</p></section>\n    <section class="stats" id="dashboard">
+      <article><label>KARYAWAN AI</label><strong>6</strong><small>Departemen aktif</small><span class="staticon">♙</span></article>
+      <article><label>TUGAS BERJALAN</label><strong id="taskCount">4</strong><small>Dalam workspace</small><span class="staticon">☷</span></article>
+      <article><label>MENUNGGU APPROVAL</label><strong>2</strong><small>Perlu keputusan Owner</small><span class="staticon">✓</span></article>
+      <article><label>AI PROVIDER</label><strong class="provider">FREE</strong><small>OpenRouter · dapat diganti</small><span class="staticon">✧</span></article>
+    </section>
+    <section class="section" id="employees">
+      <div class="sectionhead"><div><h2>Tim Karyawan AI</h2><p>Pilih karyawan untuk mulai memberi instruksi.</p></div><span class="muted">6 AGENT</span></div>
+      <div class="employees">
+        <button class="employee selected" data-employee="Direktur AI"><span class="empicon purple">♔</span><b>Direktur AI</b><small>Strategi & koordinasi</small><em>● Siap bekerja</em></button>
+        <button class="employee" data-employee="Marketing AI"><span class="empicon orange">◈</span><b>Marketing AI</b><small>Strategi pemasaran</small><em>● Siap bekerja</em></button>
+        <button class="employee" data-employee="Content Creator AI"><span class="empicon pink">✎</span><b>Content Creator AI</b><small>Ide, naskah & konten</small><em>● Siap bekerja</em></button>
+        <button class="employee" data-employee="Desainer AI"><span class="empicon blue">▧</span><b>Desainer AI</b><small>Brief visual & desain</small><em>● Siap bekerja</em></button>
+        <button class="employee" data-employee="Admin AI"><span class="empicon green">▤</span><b>Admin AI</b><small>Dokumen & operasional</small><em>● Siap bekerja</em></button>
+        <button class="employee" data-employee="Analis Data AI"><span class="empicon yellow">⌁</span><b>Analis Data AI</b><small>Riset & evaluasi</small><em>● Siap bekerja</em></button>
+      </div>
+    </section>
+    <section class="lower">
+      <div class="panel" id="chat">
+        <div class="sectionhead"><div><h2>AI Workspace</h2><p>Berkomunikasi langsung dengan karyawan pilihan.</p></div><span class="pill"><i></i> LIVE CHAT</span></div>
+        <div class="chatbody" id="chatbody"><div class="bubble ai"><b id="who">Direktur AI</b><p>Halo Owner! Saya siap membantu mengatur pekerjaan tim. Apa yang ingin kita kerjakan hari ini?</p></div></div>
+        <form id="chatForm"><input id="message" placeholder="Tulis instruksi untuk karyawan AI..." autocomplete="off"><button id="send">Kirim ↑</button></form>
+        <small class="hint">AI dapat keliru. Periksa hasil sebelum digunakan. Aksi penting harus disetujui Owner.</small>
+      </div>
+      <div class="panel" id="tasks"><div class="sectionhead"><div><h2>Daftar Tugas</h2><p>Contoh tugas workspace.</p></div><span class="muted">HARI INI</span></div>
+        <div class="task"><span class="check">✓</span><div><b>Riset ide konten mingguan</b><small>Marketing AI · Selesai</small></div></div>
+        <div class="task"><span class="loading">◌</span><div><b>Susun kalender konten</b><small>Content Creator AI · Berjalan</small></div></div>
+        <div class="task"><span class="loading">◌</span><div><b>Evaluasi performa kampanye</b><small>Analis Data AI · Berjalan</small></div></div>
+        <div class="task"><span class="pending">!</span><div><b>Publikasi materi promosi</b><small>Menunggu persetujuan Owner</small></div></div>
+      </div>
+    </section>
+    <section class="panel approval" id="approval"><div><h2>Persetujuan Owner</h2><p>Publikasi, pengiriman pesan, pembayaran, dan tindakan eksternal tidak dijalankan otomatis pada starter ini.</p></div><span class="approvaltag">2 MENUNGGU REVIEW</span></section>
+    <footer>AI Karyawan Office · Starter Edition · API key disimpan di server, bukan browser.</footer>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body></html>
